@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Interactive Calculator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="calculator">
+      <div class="display">
+        <div id="expression" class="expression"></div>
+        <div id="display" class="value">0</div>
+      </div>
+
+      <div class="buttons">
+        <button data-act="MC">MC</button>
+        <button data-act="MR">MR</button>
+        <button data-act="M+">M+</button>
+        <button data-act="M-">M-</button>
+
+        <button data-act="C">C</button>
+        <button data-act="CE">CE</button>
+        <button data-act="BACK">←</button>
+        <button data-val="/">÷</button>
+
+        <button data-val="7">7</button>
+        <button data-val="8">8</button>
+        <button data-val="9">9</button>
+        <button data-val="*">×</button>
+
+        <button data-val="4">4</button>
+        <button data-val="5">5</button>
+        <button data-val="6">6</button>
+        <button data-val="-">−</button>
+
+        <button data-val="1">1</button>
+        <button data-val="2">2</button>
+        <button data-val="3">3</button>
+        <button data-val="+">+</button>
+
+        <button data-val="0" class="zero">0</button>
+        <button data-val=".">.</button>
+        <button data-act="EQUALS" class="equals">=</button>
+      </div>
+    </div>
+
+    <div class="history">
+      <h3>History (5 terakhir)</h3>
+      <div id="historyList" class="history-list"></div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

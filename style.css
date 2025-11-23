@@ -1,0 +1,147 @@
+body {
+  margin: 0;
+  padding: 0;
+  background: #f0f2f5;
+  font-family: "Segoe UI", Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+}
+
+.container {
+  margin-top: 40px;
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.calculator {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 20px;
+  width: 320px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.display {
+  background: #f7f7f7;
+  border-radius: 15px;
+  padding: 15px;
+  margin-bottom: 20px;
+  word-wrap: break-word;
+}
+
+.expression {
+  color: #888;
+  font-size: 14px;
+  min-height: 20px;
+}
+
+.value {
+  font-size: 36px;
+  font-weight: bold;
+  text-align: right;
+  color: #222;
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+button {
+  padding: 15px 0;
+  font-size: 18px;
+  border: none;
+  border-radius: 12px;
+  background: #ffffff;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+  transition: 0.15s;
+}
+
+button:hover {
+  background: #f0f0f0;
+}
+
+button:active {
+  transform: scale(0.96);
+}
+
+.zero {
+  grid-column: span 2;
+}
+
+.equals {
+  background: #4c6ef5;
+  color: white;
+  font-weight: bold;
+}
+
+.equals:hover {
+  background: #3b5bdb;
+}
+
+button[data-val="+"] ,
+button[data-val="-"],
+button[data-val="*"],
+button[data-val="/"],
+button[data-act="C"],
+button[data-act="CE"] {
+  background: #e7f0ff;
+  color: #2b4ea2;
+  font-weight: bold;
+}
+
+.history {
+  width: 260px;
+  background: white;
+  padding: 20px;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.history h3 {
+  margin-top: 0;
+  color: #333;
+}
+
+.history-list {
+  margin-top: 10px;
+  max-height: 320px;
+  overflow-y: auto;
+  padding-right: 5px;
+}
+
+.history-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 10px;
+  background: #f7f9fc;
+  margin-bottom: 8px;
+  border-radius: 10px;
+  font-size: 14px;
+  color: #333;
+}
+
+.history-list::-webkit-scrollbar {
+  width: 6px;
+}
+.history-list::-webkit-scrollbar-thumb {
+  background: #c7c7c7;
+  border-radius: 10px;
+}
+
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+    align-items: center;
+  }
+  .history {
+    width: 100%;
+    max-width: 320px;
+  }
+}
